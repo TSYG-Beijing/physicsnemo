@@ -12,6 +12,7 @@ PhysicsNeMo Models
    api/models/fully_connected.rst
    api/models/fnos.rst
    api/models/gnns.rst
+   api/models/MezSolver.rst
    api/models/convolutional.rst
    api/models/recurrent.rst
    api/models/operators.rst

@@ -103,6 +103,7 @@ conflicts = [
 ]
 
 [tool.uv.extra-build-dependencies]
+mamba-ssm = [{ requirement = "torch", match-runtime = true }]
 torch-sparse = ["torch"]
 torch-cluster = ["torch"]
 torch-scatter = ["torch"]
@@ -359,6 +360,12 @@ uq-extras = [
 ]
 
 # Use case specific dependency groups.
+mezsolver-metis = [
+    "pymetis>=2025.2.2",
+]
+mezsolver-mamba = [
+    "mamba-ssm>=2.2.6.post3,<3; sys_platform == 'linux'",
+]
 gnns = [
     "torch_geometric>=2.8.0.post1",
     "torch_scatter>=2.1.2",

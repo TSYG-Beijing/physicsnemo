@@ -1,0 +1,3 @@
+# Preserve the bytes of the two published partition manifests.
+manifest.json -text whitespace=cr-at-eol
+checksums.json -text whitespace=cr-at-eol

@@ -1,0 +1,2 @@
+# Per-frame release tables are hashed as distributed.
+metrics/*.csv -text

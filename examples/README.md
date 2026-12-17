@@ -78,6 +78,7 @@ The several examples inside PhysicsNeMo can be classified based on their domains
 
 |Use case|Model|
 | --- | --- |
+|[Frontal impact on a 5,055-region vehicle mesh*](./vehicle_crash/)|MezSolver|
 |[Deforming Plate](./structural_mechanics/deforming_plate/)|MeshGraphNet|
 |[Machine Learning Surrogates for Automotive Crash Dynamics](./structural_mechanics/crash)|GeoTransolver, Transolver, MeshGraphNet, FIGConvUNet, DeFormer|
 

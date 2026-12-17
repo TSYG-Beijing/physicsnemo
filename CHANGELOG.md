@@ -10,6 +10,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- Add experimental MezSolver models for displacement prediction, including
+  finite-element partitioning and graph preprocessing. Optional PyMetis
+  and Mamba backends are available through separate extras.
+- Add a vehicle crash example with partition replay, three-stage training
+  and inference with the released MezSolver checkpoints.
 - `physicsnemo.mesh.calculus.compute_gradient_points_lsq` takes `adjacency=`,
   a neighbor graph to use instead of the mesh's own, such as a
   k-nearest-neighbor graph on a point cloud. It and
